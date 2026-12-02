@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a0bf15a12a528be438e5d078e23e6e26
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/Particles/P_PowerUp_1.prefab
+  uploadId: 818940

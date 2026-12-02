@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3722d907bd998654697b961a71b824bb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/Particles/P_EnemyKill.prefab
+  uploadId: 818940

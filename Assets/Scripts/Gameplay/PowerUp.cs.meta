@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 534aad58598c44a489d56350e0185a38
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Scripts/Gameplay/PowerUp.cs
+  uploadId: 818940

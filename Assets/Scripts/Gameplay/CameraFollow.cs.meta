@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 9e93888a9aa6b39419b613d725ae6742
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Scripts/Gameplay/CameraFollow.cs
+  uploadId: 818940

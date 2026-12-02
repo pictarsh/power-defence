@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: daf6dc27fad8a7442bbb06aa1ee6159e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/Gameplay/PowerUpSpawners.prefab
+  uploadId: 818940

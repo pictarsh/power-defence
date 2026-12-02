@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9b615989f54da2445b62779158d7c893
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/Gameplay/PowerUpManager.prefab
+  uploadId: 818940

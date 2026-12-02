@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 341af423a53514245af7229ff1e5a384
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Art/Animations/character-body-1.controller
+  uploadId: 818940

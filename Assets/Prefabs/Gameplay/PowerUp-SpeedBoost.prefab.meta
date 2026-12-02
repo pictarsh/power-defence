@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6d13c49866a879142a01e7c2e4faf826
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/Gameplay/PowerUp-SpeedBoost.prefab
+  uploadId: 818940

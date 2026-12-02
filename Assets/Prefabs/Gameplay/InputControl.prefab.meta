@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 877c0928729384142930838159951503
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/Gameplay/InputControl.prefab
+  uploadId: 818940

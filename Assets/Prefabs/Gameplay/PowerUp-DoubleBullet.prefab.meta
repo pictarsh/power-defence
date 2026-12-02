@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9183be24ce0d5a546a6da67a4824d238
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/Gameplay/PowerUp-DoubleBullet.prefab
+  uploadId: 818940

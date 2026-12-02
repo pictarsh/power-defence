@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 57e4794a23963e3498317d91de0f8be2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/UI/win-ui.prefab
+  uploadId: 818940

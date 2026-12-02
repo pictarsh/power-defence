@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5bb428a4a5d292c4aaa2c2d8481ebab4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Scenes/level-1_Profiles/Post-process Volume
+    Profile.asset
+  uploadId: 818940

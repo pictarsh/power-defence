@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 25b7e82ab44efac46a2cd55d1f921cea
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/CharacterBodies/character-body-6.prefab
+  uploadId: 818940

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 46ceefd52951aee40a6446cc6aa0eacf
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 344492
+  packageName: Power Defence Shooter 3D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PowerDefenceShooter/Prefabs/Particles/P_Hit_1.prefab
+  uploadId: 818940
